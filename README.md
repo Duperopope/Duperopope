@@ -1,33 +1,30 @@
-### Samir Medjaher — Développeur de produits et outils numériques
+<p align="center"><img src="assets/profile-header.svg" alt="Samir Medjaher — Produits numériques, support IT et réseaux" width="100%"></p>
 
-Je conçois des applications web, des outils métier et des prototypes complets, du besoin initial au déploiement. Mon parcours associe développement autodidacte, supervision réseau et réalisation de projets pour des utilisateurs réels. Basé dans la métropole lyonnaise, je développe mes projets sous le nom **Kairos Forge**.
+Je conçois des applications web, des outils métier et des prototypes complets, du besoin initial au déploiement. Mon parcours associe développement autodidacte, supervision réseau et réalisation de projets pour des utilisateurs réels.
 
-**Portfolio :** [duperopope.github.io/SamirMedjaher](https://duperopope.github.io/SamirMedjaher/) · **LinkedIn :** [samir-medjaher](https://www.linkedin.com/in/samir-medjaher/) · **Email :** s.medjaher@gmail.com
+<p align="center"><a href="https://duperopope.github.io/SamirMedjaher/"><strong>Portfolio</strong></a> · <a href="https://www.linkedin.com/in/samir-medjaher/">LinkedIn</a> · <a href="mailto:s.medjaher@gmail.com">Email</a></p>
 
----
+<p align="center"><img src="assets/profile-metrics.svg" alt="18 dépôts publics, 6 langages principaux, 203 tests sur FIMO Check et un site client livré" width="88%"></p>
 
-#### Projets phares
+## Projets livrés et maintenus
 
-| Projet | Description |
+| Projet | Résultat | Socle technique |
+|---|---|---|
+| [Construction Comores](https://constructioncomores.com) | Site professionnel livré et exploité en production | Web · SEO · déploiement |
+| [FIMO Check](https://github.com/Duperopope/rse-rsn-calculator) | Application métier avec moteur de règles, export PDF et 203 tests QA | React · Node.js · tests |
+| [Frame Factory](https://github.com/Duperopope/frame-factory) | Optimiseur de builds avec intégration continue et démonstration en ligne | TypeScript · CI/CD |
+| [Wakfu Assistant](https://github.com/Duperopope/wakfu-assistant) | Overlay temps réel et application de bureau | Tauri · Rust · SolidJS |
+
+## Laboratoire
+
+| Projet | Angle d’exploration |
 |---|---|
-| [constructioncomores.com](https://constructioncomores.com) | Site professionnel livré et exploité en production |
-| [rse-rsn-calculator](https://github.com/Duperopope/rse-rsn-calculator) | Application métier avec moteur de règles, export PDF et 203 tests QA |
-| [frame-factory](https://github.com/Duperopope/frame-factory) | Build optimizer pour Warframe, avec CI/CD et démo live |
-| [wakfu-assistant](https://github.com/Duperopope/wakfu-assistant) | Overlay temps réel pour Wakfu (Tauri/Rust + SolidJS) |
-| [aimer-object-detection](https://github.com/Duperopope/aimer-object-detection) | Application de détection d'objets et gestion de jeux de données |
-| [cortex-living](https://github.com/Duperopope/cortex-living) | Prototype expérimental de boucle cognitive locale |
+| [Aimer Object Detection](https://github.com/Duperopope/aimer-object-detection) | Détection d’objets et gestion de jeux de données |
+| [Cortex Living](https://github.com/Duperopope/cortex-living) | Boucle cognitive locale et comportement expérimental |
+| [Kairos Forge Next.js Template](https://github.com/Duperopope/kairos-forge-nextjs-template) | Base réutilisable pour produits web |
 
-#### Stack
+## Compétences mobilisées
 
-`Unreal Engine` `Unity` `C#` `C++` `Python` `JavaScript / Node.js` `TypeScript`
+`Python` `JavaScript` `TypeScript` `React` `Node.js` `C#` `C++` `Rust` `Linux` `Réseaux` `GitHub Actions`
 
-#### Convention des dépôts
-
-- noms en minuscules et `kebab-case` pour les outils descriptifs ;
-- noms de marque courts conservés lorsqu’ils portent une identité de projet ;
-- description en une phrase : fonction, public ou résultat concret ;
-- dépôts de démonstration clairement identifiés comme prototypes ou templates.
-
----
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Duperopope&show_icons=true&theme=default&hide_title=true)
+> **Kairos Forge** rassemble mes outils, expérimentations et composants réutilisables. Les dépôts aboutis sont distingués des prototypes afin que leur niveau de maturité soit immédiatement lisible.
