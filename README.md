@@ -2,6 +2,12 @@
 
 Je conçois des applications web, des outils métier et des prototypes complets, du besoin initial au déploiement. Mon parcours associe développement autodidacte, supervision réseau et réalisation de projets pour des utilisateurs réels.
 
+### Recherche actuelle · Lyon
+
+Je recherche en priorité un poste **junior en support informatique / N1-N2 / proximité / supervision-NOC** sur Lyon et sa métropole. Mon expérience la plus directement mobilisable vient de la supervision réseau SFR chez Rhône Telecom (incidents N1-N2, coordination terrain) et d'une mission de support Wi-Fi/réseau à Villeurbanne. Je suis disponible rapidement et je distingue volontairement les compétences déjà pratiquées de celles à consolider selon l'environnement de l'entreprise.
+
+[Voir le profil Support IT & Réseaux](https://duperopope.github.io/SamirMedjaher/support-it.html)
+
 <p align="center"><a href="https://duperopope.github.io/SamirMedjaher/"><strong>Portfolio</strong></a> · <a href="https://www.linkedin.com/in/samir-medjaher/">LinkedIn</a> · <a href="mailto:s.medjaher@gmail.com">Email</a></p>
 
 <p align="center"><img src="assets/profile-metrics.svg" alt="18 dépôts publics, 6 langages principaux, 203 tests sur FIMO Check et un site client livré" width="88%"></p>
