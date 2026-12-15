@@ -14,6 +14,14 @@ Je recherche un poste junior en **support informatique, assistance de proximité
 
 [Consulter mon profil support informatique et réseaux](https://duperopope.github.io/SamirMedjaher/support-it.html)
 
+### Applications gratuites
+
+- [CapRoute](https://duperopope.github.io/caproute/) — Préparer ses itinéraires selon le profil de son véhicule.
+- [LignePilote](https://duperopope.github.io/caproute/tcl/) — Explorer les lignes et arrêts du réseau TCL.
+- [ColisPrêt](https://duperopope.github.io/colispret/) — Gérer ses destinataires et envois sur l’appareil, imprimer étiquettes et bons de livraison, sans compte. [Version Android (APK)](https://github.com/Duperopope/colispret/releases).
+
+[Découvrir les applications et les installer](https://duperopope.github.io/SamirMedjaher/applications.html) · [English guide](https://duperopope.github.io/SamirMedjaher/apps.html)
+
 ### Outils et réalisations
 
 - **FIMO Check** — Pendant ma formation de conducteur, j’ai créé cet outil pédagogique pour comparer les temps de conduite et de repos et préparer un bilan PDF. [Essayer](https://rse-rsn-calculator.onrender.com/) · [Télécharger FIMO Check](https://github.com/Duperopope/rse-rsn-calculator/releases/latest).
