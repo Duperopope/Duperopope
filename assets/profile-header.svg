@@ -1,7 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Samir Medjaher — Kairos Forge</title><desc id="desc">Bannière professionnelle bleue et verte dédiée aux produits numériques.</desc>
-  <defs><linearGradient id="bg"><stop stop-color="#162333"/><stop offset="1" stop-color="#20364b"/></linearGradient><linearGradient id="accent"><stop stop-color="#2b8fd0"/><stop offset="1" stop-color="#2f9e44"/></linearGradient></defs>
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/><path d="M0 238C220 190 320 278 535 220s300-50 665 0" fill="none" stroke="#2b8fd0" stroke-opacity=".22" stroke-width="2"/><path d="M0 252C220 204 330 288 550 234s300-50 650 0" fill="none" stroke="#2f9e44" stroke-opacity=".2" stroke-width="2"/>
-  <g transform="translate(72 66)"><circle cx="68" cy="82" r="57" fill="none" stroke="url(#accent)" stroke-width="5"/><path d="M40 84h56M68 56v56M50 66l36 36M86 66l-36 36" stroke="#e7f4fb" stroke-width="4" stroke-linecap="round"/><circle cx="68" cy="82" r="8" fill="#2f9e44"/></g>
-  <g font-family="Segoe UI,Arial,sans-serif"><text x="232" y="102" fill="#fff" font-size="42" font-weight="700">SAMIR MEDJAHER</text><text x="234" y="145" fill="#72b9e8" font-size="21" font-weight="600">PRODUITS NUMÉRIQUES · SUPPORT IT · RÉSEAUX</text><rect x="234" y="172" width="625" height="4" rx="2" fill="url(#accent)"/><text x="234" y="215" fill="#cbd7e3" font-size="18">Idée</text><text x="306" y="215" fill="#2b8fd0" font-size="20">→</text><text x="340" y="215" fill="#cbd7e3" font-size="18">outil</text><text x="402" y="215" fill="#2b8fd0" font-size="20">→</text><text x="438" y="215" fill="#cbd7e3" font-size="18">tests</text><text x="500" y="215" fill="#2f9e44" font-size="20">→</text><text x="536" y="215" fill="#fff" font-size="18" font-weight="700">livraison</text><text x="1008" y="72" text-anchor="end" fill="#73c985" font-size="15" font-weight="700" letter-spacing="2">KAIROS FORGE</text><text x="1008" y="218" text-anchor="end" fill="#8ca0b3" font-size="14">LYON · FRANCE</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Samir Medjaher</title>
+<desc id="desc">Support informatique, réseaux et développement à Lyon.</desc>
+<rect width="1200" height="320" rx="16" fill="#0b2427"/>
+<g fill="none" stroke="#a6e9cb" stroke-opacity=".2">
+<path d="M920-100C660 70 1240 220 940 420"/><path d="M950-100C690 70 1270 220 970 420"/><path d="M980-100C720 70 1300 220 1000 420"/><path d="M1010-100C750 70 1330 220 1030 420"/>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="64" y="67" fill="#a6e9cb" font-size="19" letter-spacing="3">LYON · FRANCE</text>
+<text x="60" y="155" fill="#f9f8f3" font-size="72" font-weight="700" letter-spacing="-3">Samir <tspan font-family="Georgia, serif" font-style="italic" font-weight="400">Medjaher</tspan><tspan fill="#a6e9cb">.</tspan></text>
+<path d="M64 195H760" stroke="#355053"/>
+<text x="64" y="247" fill="#becfcd" font-size="26">Support informatique · Réseaux · Développement</text>
+</g>
 </svg>
