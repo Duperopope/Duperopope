@@ -16,9 +16,10 @@ Je recherche un poste junior en **support informatique, assistance de proximité
 
 ### Outils et réalisations
 
-- **FIMO Check** — Analyser des temps de conduite et de repos et exporter un bilan PDF. Projet né de ma formation de conducteur. [Code et documentation](https://github.com/Duperopope/rse-rsn-calculator).
-- **ConcatCode** — Regrouper des fichiers source pour faciliter leur lecture et leur partage. [Sources Python et installation](https://github.com/Duperopope/concat-code).
-- **Construction Comores** — Maquette d’annuaire pour trouver un artisan et préparer un devis localement. [Code du site](https://github.com/Duperopope/artisans-comores).
+- **FIMO Check** — Pendant ma formation de conducteur, j’ai créé cet outil pédagogique pour comparer les temps de conduite et de repos et préparer un bilan PDF. [Essayer](https://rse-rsn-calculator.onrender.com/) · [Télécharger FIMO Check](https://github.com/Duperopope/rse-rsn-calculator/releases/latest).
+- **ConcatCode** — Je regroupe les sources d’un projet pour les relire, depuis une interface graphique ou un terminal. [Guide d’installation](https://github.com/Duperopope/concat-code) · [Télécharger ConcatCode](https://github.com/Duperopope/concat-code/releases/latest).
+- **Artisans Comores** — J’ai conçu une maquette d’annuaire avec des profils fictifs. Le brouillon de travaux reste sur l’appareil. [Essayer la maquette](https://duperopope.github.io/artisans-comores/) · [Code du site](https://github.com/Duperopope/artisans-comores).
+- **Kairos Forge** — J’utilise ce modèle Next.js pour créer des sites vitrines en cinq pages, avec navigation au clavier et thèmes clair et sombre. [Télécharger le modèle](https://github.com/Duperopope/kairos-forge-nextjs-template/releases/latest).
 - **Monolith X** — Accéder à ma bibliothèque de jeux et à mes contenus depuis le téléviseur. [Présentation en images](https://github.com/Duperopope/MonolithX).
 
 ### Expérimentations
